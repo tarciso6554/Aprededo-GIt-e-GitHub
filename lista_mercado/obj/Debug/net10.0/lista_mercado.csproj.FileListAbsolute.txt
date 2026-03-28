@@ -1,0 +1,14 @@
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\bin\Debug\net10.0\lista_mercado.exe
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\bin\Debug\net10.0\lista_mercado.deps.json
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\bin\Debug\net10.0\lista_mercado.runtimeconfig.json
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\bin\Debug\net10.0\lista_mercado.dll
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\bin\Debug\net10.0\lista_mercado.pdb
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\obj\Debug\net10.0\lista_mercado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\obj\Debug\net10.0\lista_mercado.AssemblyInfoInputs.cache
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\obj\Debug\net10.0\lista_mercado.AssemblyInfo.cs
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\obj\Debug\net10.0\lista_mercado.csproj.CoreCompileInputs.cache
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\obj\Debug\net10.0\lista_mercado.dll
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\obj\Debug\net10.0\refint\lista_mercado.dll
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\obj\Debug\net10.0\lista_mercado.pdb
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\obj\Debug\net10.0\lista_mercado.genruntimeconfig.cache
+C:\Users\tarcisio\source\repos\lista_mercado\lista_mercado\obj\Debug\net10.0\ref\lista_mercado.dll

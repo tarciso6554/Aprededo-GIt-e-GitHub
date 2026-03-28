@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "lista_mercado/1.0.0": {
+        "runtime": {
+          "lista_mercado.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "lista_mercado/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
